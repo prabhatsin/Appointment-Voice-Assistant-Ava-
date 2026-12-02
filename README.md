@@ -150,6 +150,7 @@ Things to try:
 ```bash
 python3 -m voice_io.test_vad_logic      # VAD state-machine test, no mic needed
 python3 -m voice_io.vad_listener        # live VAD/STT listener; stop Ava first
+write a VAD from sratch
 ```
 
 ## License
