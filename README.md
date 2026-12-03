@@ -151,6 +151,7 @@ Things to try:
 python3 -m voice_io.test_vad_logic      # VAD state-machine test, no mic needed
 python3 -m voice_io.vad_listener        # live VAD/STT listener; stop Ava first
 write a VAD from sratch
+write your own. inference Engine 
 ```
 
 ## License
